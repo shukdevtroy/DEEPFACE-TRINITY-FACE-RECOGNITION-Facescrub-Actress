@@ -393,7 +393,7 @@ def create_gradio_interface():
         # Header
         gr.HTML("""
             <div class="main-header">
-                <h1>🎬 DEEPFACE-TRINITY FACE RECOGNITION SYSTEM (FACESCRUB-ACTRESS)</h1>
+                <h1 style='color: white;'>🎬 DEEPFACE-TRINITY FACE RECOGNITION SYSTEM (FACESCRUB-ACTRESS)</h1>
                 <p style='font-size: 18px; margin: 10px 0 0 0;'>Upload a photo to identify the celebrity actress</p>
             </div>
         """)
