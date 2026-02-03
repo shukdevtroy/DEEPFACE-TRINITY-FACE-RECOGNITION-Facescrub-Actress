@@ -414,16 +414,6 @@ def create_gradio_interface():
                 with gr.Row():
                     predict_btn = gr.Button("🔍 Recognize Actress", variant="primary", size="lg")
                     clear_btn = gr.ClearButton(components=[input_image], value="🗑️ Clear", size="lg")
-                
-                # Actor list accordion with search
-                with gr.Accordion("📋 Available Actresses for Recognition", open=False):
-                    gr.Markdown("### Search Actresses")
-                    search_box = gr.Textbox(
-                        placeholder="🔍 Type to search for an actress...",
-                        show_label=False,
-                        container=False
-                    )
-                    actor_display = gr.HTML(filter_actors("", all_actors))
             
             with gr.Column(scale=1):
                 # Output section
@@ -432,6 +422,16 @@ def create_gradio_interface():
                 output_plot = gr.Plot(label="Visualization")
                 output_text = gr.Markdown(label="Detailed Results")
                 output_labels = gr.Label(num_top_classes=TOP_K, label="Top Predictions")
+
+        # Actor list accordion with search
+        with gr.Accordion("📋 Available Actresses for Recognition", open=False):
+            gr.Markdown("### Search Actresses")
+            search_box = gr.Textbox(
+                placeholder="🔍 Type to search for an actress...",
+                show_label=False,
+                container=False
+            )
+            actor_display = gr.HTML(filter_actors("", all_actors))
         
         # Info section
         with gr.Accordion("ℹ️ How to Use", open=False):
