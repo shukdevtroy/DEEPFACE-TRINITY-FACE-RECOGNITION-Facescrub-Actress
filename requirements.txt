@@ -1,0 +1,6 @@
+tensorflow
+opencv-python
+joblib
+matplotlib
+Pillow
+scikit-learn
